@@ -56,7 +56,9 @@ Two-phase validation approach to reduce cost and risk:
 - KServe inference server backed by private S3 model storage
 - **Istio** service mesh — Ingress Gateway, mTLS, and VirtualServices for KServe traffic routing
 
-![EP4 MLOps Architecture](assets/ep4-mlops-architecture.png)
+<p align="center">
+  <img src="assets/ep4-mlops-architecture.png" alt="EP4 MLOps Architecture" width="100%" />
+</p>
 
 ### GitOps Flow
 
