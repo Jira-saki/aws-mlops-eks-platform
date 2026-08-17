@@ -1,10 +1,7 @@
 name: DevSecOps Infrastructure Pipeline
 
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
+  workflow_dispatch: # Disabled automatic trigger on push/PR (Manual trigger only)
 
 jobs:
   validate-and-scan:
